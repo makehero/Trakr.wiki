@@ -1,12 +1,12 @@
-## RESTful APIs
+# RESTful APIs
 
 There are a number of API methods available to interact with Trakr. We are continuing to develop the API to make it as flexible as possible to fit all needs.
 
-### Access the API
+## Access the API
 
 In order to access the API, you will need to generate an API key which you can find on your user account page.  API endpoints are available through various request methods below.
 
-### API endpoints
+## API endpoints
 
 When you access each of the API method, please make sure you include your API key (x-api-key) in the request header in order to authenticate yourself. The response for the API will be a JSON message that looks like:
 
@@ -18,7 +18,7 @@ There are only two status message:
 
 If the API returns data, it will be encapsulated in the "result" element.
 
-#### Retrieve the status of a screenshot collection or comparison
+### Retrieve the status of a screenshot collection or comparison
 This API call will provide the status of a screenshot collection or comparison and let the caller know if the task is complete (or in progress) and in case of the comparison, the amount of difference found.
 
 **Endpoint:** /api/v1/status/[id] 
@@ -33,7 +33,7 @@ This API call will provide the status of a screenshot collection or comparison a
 
 ***
 
-#### Get all comparisons for a project
+### Get all comparisons for a project
 This API call will retrieve all of the comparisons for a project and some high-level information
 
 **Endpoint:** /api/v1/project/[id]/get_comparisons 
@@ -56,7 +56,7 @@ The result set is a nested JSON with the following attributes:
 
 ***
 
-#### Create a new screenshot collection
+### Create a new screenshot collection
 This API call will create a screenshot collection in an existing project on the platform. The API caller user must be the owner of the project or have access to create screenshot collection in the project.
 
 **Endpoint:** /api/v1/project/[id]/screenshot 
@@ -72,7 +72,7 @@ This API call will create a screenshot collection in an existing project on the 
 
 ***
 
-#### Compare with the last screenshot collection (In the same environment)
+### Compare with the last screenshot collection (In the same environment)
 This API call will create a new screenshot collection (in the specified environment) and then compare with the last screenshot collection created in the project. If there is no previous screenshot collection in the project, it will simply create a new screenshot collection.
 
 **Endpoint:** /api/v1/project/[id]/compare_self 
@@ -88,7 +88,7 @@ This API call will create a new screenshot collection (in the specified environm
 
 ***
 
-#### Compare between 2 pre-defined environments (For example, production vs. staging)
+### Compare between 2 pre-defined environments (For example, production vs. staging)
 This API call will compare the latest screenshot collections in the given environments. If there is no screenshot collection available, it will create them first.
 
 **Endpoint:** /api/v1/project/[id]/compare_environments 
@@ -105,7 +105,7 @@ This API call will compare the latest screenshot collections in the given enviro
 
 ***
 
-#### Perform a quick comparison
+### Perform a quick comparison
 This API call will quickly perform comparisons for 2 URLs.
 
 **Endpoint:** /api/v1/project/[id]/compare_custom 
@@ -130,7 +130,7 @@ The result set is a JSON with the following attributes
 
 ***
 
-#### Create a new project
+### Create a new project
 This call will create a new project on Trakr
 
 **Endpoint:** /api/v1/project
