@@ -88,6 +88,23 @@ This API call will create a new screenshot collection (in the specified environm
 
 ***
 
+#### Compare between 2 pre-defined environments (For example, production vs. staging)
+This API call will compare the latest screenshot collections in the given environments. If there is no screenshot collection available, it will create them first.
+
+**Endpoint:** /api/v1/project/[id]/compare_environments 
+
+**Request method:** POST
+
+**Method arguments:**
+* id (required) - the numeric id of the project. 
+* environment (required) - the project (website) environment, accepted values are: production|staging|development.This argument is passed in as part of the POST data.
+* environment1 (required) - the project (website) environment, accepted values are: production|staging|development.This argument is passed in as part of the POST data.
+
+**Example:**
+`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/compare_self --data '{"environment":"production", "environment1":"staging"}'
+
+***
+
 #### Perform a quick comparison
 This API call will quickly perform comparisons for 2 URLs.
 
