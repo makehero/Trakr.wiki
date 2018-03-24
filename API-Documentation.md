@@ -101,7 +101,7 @@ This API call will compare the latest screenshot collections in the given enviro
 * environment1 (required) - the project (website) environment, accepted values are: production|staging|development.This argument is passed in as part of the POST data.
 
 **Example:**
-`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/compare_self --data '{"environment":"production", "environment1":"staging"}'
+`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/compare_self --data '{"environment":"production", "environment1":"staging"}'`
 
 ***
 
