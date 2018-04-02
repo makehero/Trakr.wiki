@@ -106,7 +106,7 @@ This API call will compare the latest screenshot collections in the given enviro
 ***
 
 ### Perform a quick comparison
-This API call will quickly perform comparisons for 2 URLs.
+This API call will quickly perform comparisons for 2 URLs. This method is useful when you are trying to compare between different "builds" in a continuous integration, continuous deployment environment.Please note that your custom environment **SHOULD** contain the same path/URIs as your other environments setup on the project.
 
 **Endpoint:** /api/v1/project/[id]/compare_custom 
 
@@ -114,15 +114,15 @@ This API call will quickly perform comparisons for 2 URLs.
 
 **Method arguments:**
 * id (required) - the numeric id of the project. 
-* url1 (required) - A valid URL, for example (https://www.w3.org/publishing/). This argument is passed in as part of the POST data.
-* url2 (required) - A valid URL, for example (https://dev.w3.org/publishing/). This argument is passed in as part of the POST data.
+* url1 (required) - A valid URL (base URL), for example (https://build154.example.com). This argument is passed in as part of the POST data.
+* url2 (required) - A valid URL (base URL), for example (https://build155.example.com). This argument is passed in as part of the POST data.
 * comparison_name (optional) - Name of the comparison. This argument is passed in as part of the POST data
 
 **Example:**
-`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/compare_custom --data '{"url1": "https://www.politico.com/states/new-york", "url2": "https://www.politico.com/states/new-jersey"}'`
+`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/compare_custom --data '{"url1": "https://build154.example.com", "url2": "https://build155.example.com"}'`
 
 **Example result**
-`{"status":"success","result":{"message":"Task of comparing https:\/\/www.politico.com\/states\/new-york\/ and https:\/\/www.politico.com\/states\/new-jersey\/ has started","url":"https:\/\/app.trakr.tech\/comparisons\/c-mar-3-2018-golf-vs-c-mar-3-2018-victor","id":"127"}}`
+`{"status":"success","result":{"message":"Task of comparing https:\/\/build154.example.com and https:\/\/build155.example.com has started","url":"https:\/\/app.trakr.tech\/comparisons\/c-mar-3-2018-golf-vs-c-mar-3-2018-victor","id":"127"}}`
 
 The result set is a JSON with the following attributes
 * id - the comparison id
