@@ -106,7 +106,7 @@ This API call will compare the latest screenshot collections in the given enviro
 ***
 
 ### Perform a quick comparison
-This API call will quickly perform comparisons for 2 URLs. This method is useful when you are trying to compare between different "builds" in a continuous integration, continuous deployment environment.Please note that your custom environment **SHOULD** contain the same path/URIs as your other environments setup on the project.
+This API call will quickly perform comparisons for 2 URLs. This method is useful when you are trying to compare between different "build" in a continuous integration, continuous deployment environment.Please note that your custom environment **SHOULD** contain the same path/URIs as your other environments setup on the project.
 
 **Endpoint:** /api/v1/project/[id]/compare_custom 
 
