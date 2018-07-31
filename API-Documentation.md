@@ -66,9 +66,10 @@ This API call will create a screenshot collection in an existing project on the 
 **Method arguments:**
 * id (required) - the numeric id of the project.
 * environment (optional) - the project (website) environment, accepted values are: production|staging|development. If this is not passed int it will default to the production environment. This argument is passed in as part of the POST data.
+* title (optional) - Specify the screenshot collection title.
 
 **Example:**
-`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/screenshot --data '{"environment":"production"}'`
+`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/screenshot --data '{"environment":"production", "title": "post update (July 30)"}'`
 
 ***
 
