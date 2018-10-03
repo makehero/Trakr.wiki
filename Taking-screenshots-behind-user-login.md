@@ -8,7 +8,7 @@ User login feature is currently available for the following website platforms, w
 * Drupal 8.x
 * Wordpress 4.x
 
-Also please be aware that the user login support only works for **STANDARD** login screens for these systems. If you have a customized user login system for those systems the user login feature might now work! Example of customized user login system includes:
+Also please be aware that the user login support only works for **STANDARD** login screens for these systems. If you have a customized user login system for those systems the user login feature might not work! Example of customized user login system includes:
 
 * 2 factor authentication
 * Social login (facebook, google) only
