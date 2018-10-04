@@ -5,10 +5,11 @@ We are still building up contents and organizing them in useful manners, stay tu
 * [How to test large projects](https://github.com/makehero/Trakr/wiki/Testing-large-projects)
 * [Create project for multi-lingual website](https://github.com/makehero/Trakr/wiki/Create-project-for-multilingual-websites)
 
-## Taking screenshots for websites behind login wall
+## Taking screenshots for websites behind a login wall
 
 * [Basic authentication (htpassword/shield)](https://github.com/makehero/Trakr/wiki/Basic-authentication-support)
 * [Taking screenshots behind user login](https://github.com/makehero/Trakr/wiki/Taking-screenshots-behind-user-login)
+* [Setup custom user login instruction](https://github.com/makehero/Trakr/wiki/Custom-login-instructions)
 
 ## Taking advanced screenshots
 
