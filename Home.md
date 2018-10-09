@@ -6,6 +6,7 @@ We are still building up contents and organizing them in useful manners, stay tu
 
 * [How to test large projects](https://github.com/makehero/Trakr/wiki/Testing-large-projects)
 * [Create project for multi-lingual website](https://github.com/makehero/Trakr/wiki/Create-project-for-multilingual-websites)
+* [Configure SLACK notification](https://github.com/makehero/Trakr/wiki/Configure-SLACK-notification)
 
 ## Taking screenshots for websites behind a login wall
 
