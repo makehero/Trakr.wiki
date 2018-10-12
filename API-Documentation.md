@@ -70,6 +70,11 @@ This API call will create a screenshot collection in an existing project on the 
 * username (optional) - Enter the username associated with this website environment if applicable. [(Learn more)](https://github.com/makehero/Trakr/wiki/Taking-screenshots-behind-user-login)
 * password (optional) - Enter the password associated with this website environment if applicable. [(Learn more)](https://github.com/makehero/Trakr/wiki/Taking-screenshots-behind-user-login)
 
+**Special note**
+
+If you have configured the project environment with user login, then the username and password arguments become required in the API call.
+
+
 **Example:**
 `curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/screenshot --data '{"environment":"production", "title": "post update (July 30)"}'`
 
@@ -85,9 +90,16 @@ This API call will create a new screenshot collection (in the specified environm
 **Method arguments:**
 * id (required) - the numeric id of the project. 
 * environment (optional) - the project (website) environment, accepted values are: production|staging|development. If this is not passed int it will default to the production environment. This argument is passed in as part of the POST data.
+* username (optional) - Enter the username associated with this website environment if applicable. [(Learn more)](https://github.com/makehero/Trakr/wiki/Taking-screenshots-behind-user-login)
+* password (optional) - Enter the password associated with this website environment if applicable. [(Learn more)](https://github.com/makehero/Trakr/wiki/Taking-screenshots-behind-user-login)
+
+**Special note**
+
+If you have configured the project environment with user login, then the username and password arguments become required in the API call.
 
 **Example:**
 `curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/compare_self --data '{"environment":"development"}'`
+
 
 ***
 
@@ -100,8 +112,16 @@ This API call will compare the latest screenshot collections in the given enviro
 
 **Method arguments:**
 * id (required) - the numeric id of the project. 
-* environment (required) - the project (website) environment, accepted values are: production|staging|development.This argument is passed in as part of the POST data.
 * environment1 (required) - the project (website) environment, accepted values are: production|staging|development.This argument is passed in as part of the POST data.
+* environment2 (required) - the project (website) environment, accepted values are: production|staging|development.This argument is passed in as part of the POST data.
+* username1 (optional) - Enter the username associated with this project environment1 if applicable. [(Learn more)](https://github.com/makehero/Trakr/wiki/Taking-screenshots-behind-user-login)
+* password1 (optional) - Enter the password associated with this project environment1 if applicable. [(Learn more)](https://github.com/makehero/Trakr/wiki/Taking-screenshots-behind-user-login)
+* username2 (optional) - Enter the username associated with this website environment2 if applicable. [(Learn more)](https://github.com/makehero/Trakr/wiki/Taking-screenshots-behind-user-login)
+* password2 (optional) - Enter the password associated with this website environment2 if applicable. [(Learn more)](https://github.com/makehero/Trakr/wiki/Taking-screenshots-behind-user-login)
+
+**Special note**
+
+If you have configured the one of the project environment with user login, then the username(1 or 2) and password(1 or 2) arguments become required in the API call.
 
 **Example:**
 `curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/compare_environments --data '{"environment":"production", "environment1":"staging"}'`
