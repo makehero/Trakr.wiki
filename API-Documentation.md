@@ -56,6 +56,22 @@ The result set is a nested JSON with the following attributes:
 
 ***
 
+### Delete an object in Trakr
+This API call will delete an object in Trakr
+
+**Endpoint:** /api/v1/delete/[object_type]/[id]
+
+**Request method:** GET
+
+**Method arguments:**
+* object_type (required) - The type of object. the value can be: screenshot, comparison, project
+* id (required) - the numeric id of the object.
+
+**Example:**
+`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request GET https://app.trakr.tech/api/v1/delete/screenshot/123`
+
+***
+
 ### Create a new screenshot collection
 This API call will create a screenshot collection in an existing project on the platform. The API caller user must be the owner of the project or have access to create screenshot collection in the project.
 
