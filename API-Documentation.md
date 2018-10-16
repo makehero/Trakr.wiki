@@ -124,7 +124,7 @@ This API call will compare the latest screenshot collections in the given enviro
 If you have configured the one of the project environment with user login, then the username(1 or 2) and password(1 or 2) arguments become required in the API call.
 
 **Example:**
-`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/compare_environments --data '{"environment":"production", "environment1":"staging"}'`
+`curl --header 'x-api-key: cf160643934c3628fc736f7f6f124f35' --request POST https://app.trakr.tech/api/v1/project/41/compare_environments --data '{"environment1":"production", "environment2":"staging"}'`
 
 ***
 
