@@ -24,6 +24,7 @@ We are still building up contents and organizing them in useful manners, stay tu
 
 * [Retrieve the status of a screenshot collection or comparison](https://github.com/makehero/Trakr/wiki/API-Documentation#retrieve-the-status-of-a-screenshot-collection-or-comparison)
 * [Get all comparisons for a project](https://github.com/makehero/Trakr/wiki/API-Documentation#get-all-comparisons-for-a-project)
+* [Delete an object](https://github.com/makehero/Trakr/wiki/API-Documentation#delete-an-object-in-trakr)
 * [Create a new screenshot collection](https://github.com/makehero/Trakr/wiki/API-Documentation#create-a-new-screenshot-collection)
 * [Compare with last screenshot in the same environment](https://github.com/makehero/Trakr/wiki/API-Documentation#compare-with-the-last-screenshot-collection-in-the-same-environment)
 * [Compare between 2 pre-defined environments (For example, production vs. staging)](https://github.com/makehero/Trakr/wiki/API-Documentation#compare-between-2-pre-defined-environments-for-example-production-vs-staging)
