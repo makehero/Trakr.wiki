@@ -16,6 +16,7 @@ We are still building up contents and organizing them in useful manners, stay tu
 
 ## Taking advanced screenshots
 
+* [Adding cookies](https://github.com/makehero/Trakr/wiki/Adding-cookies)
 * [Bypass caching (before taking screenshot)](https://github.com/makehero/Trakr/wiki/Advanced:-Bypass-caching-(Experimental))
 * [Remove or Mask Elements](https://github.com/makehero/Trakr/wiki/Advanced:-Remove-or-Mask-Elements)
 * [Cropping screenshot](https://github.com/makehero/Trakr/wiki/Advanced:-cropping-screenshot)
